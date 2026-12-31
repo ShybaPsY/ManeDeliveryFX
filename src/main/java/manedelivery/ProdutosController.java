@@ -89,7 +89,7 @@ public class ProdutosController {
         if (volume == 0)
             erros.put(tfVolume, "volume em ml");
         if (preco.isEmpty())
-            erros.put(tfPreco, "preço, como 8,50");
+            erros.put(tfPreco, "preço (como 8,50)");
         marcar(erros);
         if (!erros.isEmpty()) {
             erros.keySet().iterator().next().requestFocus();
