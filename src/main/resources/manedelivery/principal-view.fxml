@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="manedelivery.PrincipalController">
+    <fx:define><ToggleGroup fx:id="menu"/></fx:define>
+    <left>
+        <VBox styleClass="lateral" spacing="4">
+            <Label text="Mané&#10;Delivery" minHeight="-Infinity" styleClass="marca"/>
+            <ToggleButton fx:id="btPedido" text="Novo pedido" maxWidth="Infinity" onAction="#onMenu" toggleGroup="$menu" styleClass="menu">
+                <graphic><Label text="F2" styleClass="atalho"/></graphic>
+            </ToggleButton>
+            <ToggleButton fx:id="btPedidos" text="Pedidos" maxWidth="Infinity" onAction="#onMenu" toggleGroup="$menu" styleClass="menu">
+                <graphic><Label text="F3" styleClass="atalho"/></graphic>
+            </ToggleButton>
+            <ToggleButton fx:id="btProdutos" text="Produtos" maxWidth="Infinity" onAction="#onMenu" toggleGroup="$menu" styleClass="menu">
+                <graphic><Label text="F4" styleClass="atalho"/></graphic>
+            </ToggleButton>
+            <ToggleButton fx:id="btCadastros" text="Cadastros" maxWidth="Infinity" onAction="#onMenu" toggleGroup="$menu" styleClass="menu">
+                <graphic><Label text="F5" styleClass="atalho"/></graphic>
+            </ToggleButton>
+            <ToggleButton fx:id="btRelatorios" text="Relatórios" maxWidth="Infinity" onAction="#onMenu" toggleGroup="$menu" styleClass="menu">
+                <graphic><Label text="F6" styleClass="atalho"/></graphic>
+            </ToggleButton>
+        </VBox>
+    </left>
+    <center><StackPane fx:id="centro"/></center>
+</BorderPane>

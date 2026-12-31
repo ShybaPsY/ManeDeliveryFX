@@ -1,0 +1,56 @@
+/* verde de garrafa, amarelo de engradado */
+.root {
+    -garrafa: #0f4d37;
+    -garrafa-clara: #1a6a4e;
+    -engradado: #f5b81c;
+    -fundo: #e9efeb;
+    -tinta: #13221b;
+    -tinta-fraca: #52645b;
+    -erro: #b0211f;
+    -color-accent-emphasis: -garrafa;
+    -color-accent-fg: -garrafa;
+    -color-accent-muted: #7fb09c;
+    -color-accent-subtle: #dcebe4;
+    -fx-font-family: "Barlow";
+    -fx-font-size: 15px;
+    -fx-background-color: -fundo;
+}
+
+.lateral { -fx-background-color: -garrafa; -fx-padding: 22 12 16 12; -fx-min-width: 200; -fx-pref-width: 200; }
+.marca { -fx-font-family: "Barlow Condensed"; -fx-font-weight: bold; -fx-font-size: 34px; -fx-text-fill: -engradado; -fx-line-spacing: -10; -fx-padding: 0 0 18 10; }
+.menu {
+    -fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 16px; -fx-alignment: center-left; -fx-padding: 10; -fx-graphic-text-gap: 10;
+    -fx-background-radius: 6; -fx-border-width: 0; -fx-background-insets: 0;
+}
+.menu:hover { -fx-background-color: -garrafa-clara; }
+.menu:selected { -fx-background-color: -engradado; -fx-text-fill: -tinta; -fx-font-weight: bold; }
+.menu:focus-visible { -fx-border-color: white; -fx-border-width: 2; -fx-border-radius: 6; -fx-padding: 8; }
+.atalho { -fx-text-fill: #a9cdbd; -fx-font-size: 12px; -fx-min-width: 18; }
+.menu:selected .atalho { -fx-text-fill: -tinta; }
+
+.tela { -fx-padding: 20 24 24 24; }
+.titulo { -fx-font-family: "Barlow Condensed"; -fx-font-weight: bold; -fx-font-size: 36px; -fx-text-fill: -tinta; -fx-padding: 0 0 12 0; }
+.subtitulo { -fx-font-family: "Barlow Condensed"; -fx-font-weight: bold; -fx-font-size: 22px; -fx-text-fill: -tinta; }
+.total { -fx-font-family: "Barlow Condensed"; -fx-font-weight: bold; -fx-font-size: 40px; -fx-text-fill: -tinta; }
+.folha { -fx-background-color: white; -fx-background-radius: 8; -fx-padding: 16; }
+.meio { -fx-background-insets: 0 16 0 16; -fx-padding: 16 32 16 32; }
+.primeira { -fx-background-insets: 0 16 0 0; -fx-padding: 16 32 16 16; }
+.rolagem, .rolagem > .viewport { -fx-background-color: transparent; }
+.forte { -fx-font-weight: bold; }
+.fraco { -fx-text-fill: -tinta-fraca; -fx-font-size: 13px; }
+.erro { -fx-text-fill: -erro; }
+
+.button.principal { -fx-background-color: -engradado; -fx-text-fill: -tinta; -fx-font-weight: bold; -fx-font-size: 16px; -fx-border-width: 0; -fx-background-insets: 0; }
+.button.principal:hover { -fx-background-color: #ffc933; }
+.button.principal:focus-visible { -fx-border-color: -garrafa; -fx-border-width: 2; -fx-border-radius: 4; }
+.quantidade { -fx-font-weight: bold; -fx-min-width: 34; -fx-min-height: 32; -fx-padding: 0; -fx-background-color: #dcebe4; -fx-text-fill: -garrafa; -fx-border-width: 0; }
+.quantidade:hover { -fx-background-color: -garrafa; -fx-text-fill: white; }
+
+.list-view { -fx-border-width: 0; -fx-background-insets: 0; -fx-padding: 0; }
+.list-cell { -fx-padding: 7 8 7 8; -fx-background-color: white; -fx-border-color: transparent transparent #e3ebe6 transparent; -fx-border-width: 0 0 1 0; }
+.list-cell:empty { -fx-border-color: transparent; }
+.list-cell:filled:hover { -fx-background-color: #f3f8f5; }
+.list-cell:filled:selected { -fx-background-color: #dcebe4; }
+.list-cell:filled:selected .label { -fx-text-fill: -tinta; }
+.combo-box-popup .list-cell { -fx-border-width: 0; }
+.combo-box > .list-cell, .combo-box > .list-cell:filled:selected, .combo-box > .list-cell:filled:hover { -fx-background-color: transparent; -fx-border-width: 0; }

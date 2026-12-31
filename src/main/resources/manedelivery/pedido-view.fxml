@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="manedelivery.PedidoController" styleClass="tela">
+    <top><Label fx:id="lbTitulo" text="Novo pedido" styleClass="titulo"/></top>
+    <left>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" minWidth="270" prefWidth="270" styleClass="rolagem">
+        <VBox spacing="12" styleClass="folha">
+            <VBox spacing="4">
+                <Label text="Telefone" labelFor="$tfFone"/>
+                <TextField fx:id="tfFone" maxWidth="Infinity" promptText="(18) 99999-0000"/>
+            </VBox>
+            <Label fx:id="lbConhecido" styleClass="fraco"/>
+            <VBox spacing="4">
+                <Label text="Nome" labelFor="$tfCliente"/>
+                <TextField fx:id="tfCliente" maxWidth="Infinity" />
+            </VBox>
+            <VBox spacing="4">
+                <Label text="CEP" labelFor="$tfCep"/>
+                <TextField fx:id="tfCep" maxWidth="Infinity" promptText="19000-000"/>
+            </VBox>
+            <Label fx:id="lbCep" styleClass="fraco" wrapText="true"/>
+            <VBox spacing="4">
+                <Label text="Endereço" labelFor="$tfLocal"/>
+                <TextField fx:id="tfLocal" maxWidth="Infinity" />
+            </VBox>
+            <VBox spacing="4">
+                <Label text="Número e complemento" labelFor="$tfNumero"/>
+                <TextField fx:id="tfNumero" maxWidth="Infinity" />
+            </VBox>
+            <VBox spacing="4">
+                <Label text="Pagamento" labelFor="$cbPagamento"/>
+                <ComboBox fx:id="cbPagamento" maxWidth="Infinity" promptText="Escolha"/>
+            </VBox>
+        </VBox>
+        </ScrollPane>
+    </left>
+    <center>
+        <VBox spacing="10" styleClass="folha, meio">
+            <TextField fx:id="tfBusca" promptText="Procurar produto e apertar Enter"/>
+            <ListView fx:id="lvProdutos" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </center>
+    <right>
+        <VBox spacing="10" minWidth="400" prefWidth="400" styleClass="folha">
+            <ListView fx:id="lvItens" VBox.vgrow="ALWAYS"/>
+            <HBox alignment="BASELINE_LEFT">
+                <Label text="Total" styleClass="subtitulo"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="lbTotal" styleClass="total"/>
+            </HBox>
+            <Label fx:id="lbErro" styleClass="erro" wrapText="true" minHeight="-Infinity"/>
+            <HBox spacing="8">
+                <Button fx:id="btVoltar" text="Voltar" onAction="#onVoltar" minHeight="44"/>
+                <Button fx:id="btSalvar" text="Fechar pedido" onAction="#onSalvar" styleClass="principal" maxWidth="Infinity" minHeight="44" HBox.hgrow="ALWAYS"/>
+            </HBox>
+        </VBox>
+    </right>
+</BorderPane>
